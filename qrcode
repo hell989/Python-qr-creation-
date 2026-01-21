@@ -1,0 +1,12 @@
+import qrcode
+'''Here you ask the user for any link to be converted'''
+url = input("Enter the url").strip()
+'''here you pass the location of the source where you want your .PNG file'''
+file_path ="c:\\qrcode.png"
+'''Here you use the built-in package of qrcode'''
+qr = qrcode.QRCode()
+qr.add_data(url)
+'''Here the image gets generated'''
+img = qr.make_image()
+img.save(file_path)
+print("Custom QR code created!")
